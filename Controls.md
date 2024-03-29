@@ -1,5 +1,4 @@
 # [MUI Checkbox](https://mui.com/material-ui/react-checkbox/)
-## Description
 This control is great for when a user needs to indicate a yes or no. Fully supports modern theming + theme overrides. Ripple effect gives the control a nice modern feel.
 <p align="center">
   <img src="https://github.com/connorI55/MUI_PowerAppsControls/blob/main/GitHub_Resources/Checkbox_Demo.gif?raw=true" alt="Alt text for the image" width="233" height="100">
